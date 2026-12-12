@@ -37,7 +37,7 @@ Download the code
 
 The code can be found in the repository, it can be downloaded as ZIP by clicking in the green Code button. 
 
-To reduce the code in the notebooks we have created the files: functions.py and  GM_data.py that can be found in this repository
+To reduce the code in the notebooks we have created the files: functions.py, colores.py and  GM_data.py that can be found in this repository
 
 How to run the notebook
 
