@@ -50,6 +50,6 @@ Authors:
 
 Manuel Bullejos, Manuel Martín-Martín.
 
-This research was funded by the Spanish Ministry of Science and Innovation (Research Project PID2020-114381GB-100), 
+This research was funded by the Spanish Ministry of Science and Innovation (Research Project PID2025-167899NB-I00), 
 Research Groups and Projects of the Generalitat Valenciana from the University of Alicante (CTMA-IGA), and 
 Research Group FQM-343 of the Junta de Andalucía.
